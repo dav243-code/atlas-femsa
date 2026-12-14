@@ -1,0 +1,7 @@
+﻿id_subsidiaria_principal,id_empresa,nombre_publicado,actividad_principal,participacion,fecha_referencia,nota
+SUBP-01,E-BIMBO-S-A-DE-C-V,"Bimbo, S.A. de C.V.",Panificación,97%,2025-12-31,
+SUBP-02,E-BARCEL-S-A-DE-C-V,"Barcel, S.A. de C.V.",Botanas,98%,2025-12-31,
+SUBP-03,,"Canada Bread Corporation, LLC.",Panificación,100%,2025-12-31,"La estructura societaria no registra una sociedad con ese nombre (registra Canada Bread Company, LTD.); no se enlaza por inferencia."
+SUBP-04,E-BIMBO-BAKERIES-INC,"Bimbo Bakeries, Inc. (BBU)",Panificación,100%,2025-12-31,
+SUBP-05,E-BIMBO-DO-BRASIL-LTDA,"Bimbo do Brasil, Ltda.",Panificación,100%,2025-12-31,
+SUBP-06,E-BAKERY-IBERIAN-INVESTMENTS-S-L,"Bakery Iberian Investments, S.L.U.",Panificación,100%,2025-12-31,"Mismo nombre: el reporte anual escribe S.L.U. (sociedad unipersonal) y la estructura societaria, S.L."

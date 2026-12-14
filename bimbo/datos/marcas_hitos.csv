@@ -1,0 +1,58 @@
+﻿id_hito,id_marca,fecha,fecha_texto,tipo,texto
+MB-001,M-BIMBO,1945,1945,origen,"Primeros productos con los que el grupo empezó a operar en México: pan blanco chico y grande, pan negro y pan tostado."
+MB-002,M-BIMBO,2011-12,diciembre de 2011,adquisición,"Con Bimbo Iberia (negocio de panificación fresca de Sara Lee en España y Portugal, 115 millones de euros) el grupo obtuvo la marca Bimbo en la Península Ibérica, entre otras."
+MB-003,M-BIMBO,2025,2025,posición de mercado,"Primera posición como la marca más elegida en el sector de alimentos en México (Kantar Worldpanel, «Brand Footprint» 2025, citado por la emisora)."
+MB-004,M-MARINELA,1956-05,mayo de 1956,origen,"Se constituyó Pasteles y Bizcochos, S.A., hoy Productos Marinela, S.A.: entrada a la pastelería."
+MB-005,M-MARINELA,1984,1984,exportación,Primera exportación del grupo: distribución de productos Marinela en Estados Unidos.
+MB-006,M-BARCEL,,periodo no fechado en el texto,origen,"Entrada a las botanas saladas con la compra de una fábrica en Querétaro, «antecesora de lo que hoy es Barcel». El reporte no da el año."
+MB-007,M-BARCEL,2013-03,marzo de 2013,planta,Inauguración de la planta Barcel Occidente en Jalisco (botanas y confitería).
+MB-008,M-SUANDY,,década de 1970,lanzamiento,"Bimbo lanzó la línea Suandy, de productos de alta repostería elaborados con mantequilla."
+MB-009,M-TIA-ROSA,1979,1979,lanzamiento,"Lanzamiento nacional de Tía Rosa, con imagen de panadería casera."
+MB-010,M-WONDER,1986,1986,adquisición,"Compra de Continental de Alimentos, S.A. de C.V., productora de la marca Wonder, hasta entonces competidora directa."
+MB-011,M-LARA,1992,1992,adquisición,Compra de la fábrica Galletas Lara: entrada formal a las galletas tradicionales.
+MB-012,M-MRS-BAIRD-S,1998,1998,adquisición,"Compra de Mrs. Baird’s en Texas, Estados Unidos."
+MB-013,M-PYC,2000-11,noviembre de 2000,adquisición,"Compra de Pan Pyc, la segunda panificadora de Perú según el reporte."
+MB-014,M-LA-MEJOR,2000-12,diciembre de 2000,adquisición,"Compra de la empresa guatemalteca La Mejor (Guatemala, El Salvador y Honduras)."
+MB-015,M-PLUSVITA,2001-03,marzo de 2001,adquisición,"Compra del 100 % de Plus Vita, Ltda., una de las mayores panificadoras de Brasil."
+MB-016,M-PLUSVITA,2025,2025,lanzamiento,Expansión de la categoría de pan brioche en Brasil con la marca Plusvita.
+MB-017,M-OROWEAT,2002-03,marzo de 2002,adquisición,"Compra de las operaciones de panificación del oeste de Estados Unidos de George Weston Limited (610 millones de dólares), con Oroweat entre las marcas obtenidas."
+MB-018,M-ENTENMANN-S,2002-03,marzo de 2002,adquisición,Marca obtenida con las operaciones del oeste de Estados Unidos de George Weston Limited (610 millones de dólares).
+MB-019,M-THOMAS,2002-03,marzo de 2002,adquisición,Marca obtenida con las operaciones del oeste de Estados Unidos de George Weston Limited (610 millones de dólares).
+MB-020,M-BOBOLI,2002-03,marzo de 2002,adquisición,Marca obtenida con las operaciones del oeste de Estados Unidos de George Weston Limited (610 millones de dólares).
+MB-021,M-THOMAS,2025,2025,posición de mercado,"Lidera las categorías de English muffins y bagels en Estados Unidos (Circana 2025, citado por la emisora)."
+MB-022,M-EL-GLOBO,2005-07,julio de 2005,adquisición,Compra de las pastelerías «El Globo».
+MB-023,M-LOGO-LOGO-EL-MOLINO,2006-06,junio de 2006,adquisición,"Compra de activos y marcas de las pastelerías «El Molino» (el reporte da «$42», sin unidad en la frase)."
+MB-024,M-NUTRELLA,1972,1972,origen,"Nutrella se fundó en 1972 (pan empacado, bollería y pastelitos; líder en el sur de Brasil según el reporte)."
+MB-025,M-NUTRELLA,2008-05,mayo de 2008,adquisición,"Compra del 75 % de Nutrella Alimentos, S.A."
+MB-026,M-ARNOLD,2009-01-21,21 de enero de 2009,portafolio,"Marca del portafolio de BBU tras la compra de Weston Foods Inc. (2,505 millones de dólares); el reporte la lista entre las marcas premium de la operación consolidada."
+MB-027,M-BROWNBERRY,2009-01-21,21 de enero de 2009,portafolio,Marca del portafolio de BBU tras la compra de Weston Foods Inc.; el reporte la lista entre las marcas premium de la operación consolidada.
+MB-028,M-FREIHOFER-S,2009-01-21,21 de enero de 2009,portafolio,Marca del portafolio de BBU tras la compra de Weston Foods Inc.; el reporte la lista entre las marcas premium de la operación consolidada.
+MB-029,M-STROEHMANN,2009-01-21,21 de enero de 2009,portafolio,Marca del portafolio de BBU tras la compra de Weston Foods Inc.; el reporte la lista entre las marcas premium de la operación consolidada.
+MB-030,M-SANISSIMO,2009-11,noviembre de 2009,adquisición,"Compra de los activos de producción, distribución y venta de los productos de maíz marca Sanissimo."
+MB-031,M-FARGO,2011-09,septiembre de 2011,adquisición,"Compra del 70 % restante de Fargo, el mayor productor y distribuidor de pan de Argentina según el reporte."
+MB-032,M-LACTAL,2011-09,septiembre de 2011,adquisición,Marca incluida en la compra del 70 % restante de Fargo (Argentina).
+MB-033,M-SARA-LEE,2011-11-06,6 de noviembre de 2011,licencia,"Con el negocio de panificación fresca de Sara Lee en Estados Unidos, el grupo obtuvo la licencia exclusiva y perpetua de la marca Sara Lee para ciertos productos de panificación fresca en América, Asia, África y algunos países de Europa."
+MB-034,M-COLONIAL,2011-11-06,6 de noviembre de 2011,adquisición,Marca obtenida con el negocio de panificación fresca de Sara Lee en Estados Unidos (749 millones de dólares según el reporte anual 2025).
+MB-035,M-HEINERS,2011-11-06,6 de noviembre de 2011,adquisición,Marca obtenida con el negocio de panificación fresca de Sara Lee en Estados Unidos.
+MB-036,M-RAINBO,2011-11-06,6 de noviembre de 2011,adquisición,Marca obtenida con el negocio de panificación fresca de Sara Lee en Estados Unidos.
+MB-037,M-SILUETA,2011-12,diciembre de 2011,adquisición,"Marca incluida en la compra de Bimbo Iberia (Sara Lee en España y Portugal, 115 millones de euros)."
+MB-038,M-ORTIZ,2011-12,diciembre de 2011,adquisición,Marca incluida en la compra de Bimbo Iberia (Sara Lee en España y Portugal).
+MB-039,M-MARTINEZ,2011-12,diciembre de 2011,adquisición,Marca incluida en la compra de Bimbo Iberia (Sara Lee en España y Portugal).
+MB-040,M-VACHON,2015,principios de 2015,adquisición,"Marca incluida en la compra de Saputo Bakery Inc., líder de pastelitos en Canadá."
+MB-041,M-HOSTESS,2015,principios de 2015,adquisición,Marca incluida en la compra de Saputo Bakery Inc. (Canadá). No es la Hostess de Interstate Bakeries que el reporte menciona en 2007.
+MB-042,M-STONEMILL,2017,2017,adquisición,Compra de Stonemill Bakehouse en Canadá (procesos artesanales e ingredientes orgánicos; ventas de 18 millones de dólares canadienses en 2016).
+MB-043,M-HARVEST-GOLD,2017-05-25,25 de mayo de 2017,adquisición,"Marca de Ready Roti, con la que el grupo llegó a India (65 %)."
+MB-044,M-MANKATTAN,2018-02,febrero de 2018,adquisición,"Acuerdo para adquirir Grupo Mankattan, panificadora de China; la compra se completó en 2018."
+MB-045,M-VEL-PITAR,2023-01-09,9 de enero de 2023,adquisición,Compra de Vel Pitar en Rumanía.
+MB-046,M-DON-DON,2025-05-31,31 de mayo de 2025,adquisición,Compra de Grupo Don Don (Serbia y otros países de los Balcanes).
+MB-047,M-WICKBOLD,2025-10-06,6 de octubre de 2025,adquisición,Compra de Grupo Wickbold en Brasil.
+MB-048,M-DEMPSTER-S,2025,2025,posición de mercado,"Encabeza las ventas de pan empacado en Canadá (Nielsen 2025, citado por la emisora)."
+MB-049,M-DONUTS,2025,2025,posición de mercado,"Marca más vendida de rosquillas en España (Nielsen 2025, citado por la emisora)."
+MB-050,M-LOGO-LOGO-ARTESANO-MASA-MADRE-14,2025,2025,lanzamiento,Lanzamiento destacado del portafolio en México y Latinoamérica en 2025.
+MB-051,M-BIMBO-QSR,2017,2017,adquisición,"Tras la compra de East Balt Bakeries, Bimbo QSR se convirtió en uno de los proveedores mundiales líderes de la industria de restaurantes de comida rápida."
+MB-052,M-BIMBO-QSR,2020-02-13,13 de febrero de 2020,asociación,"Convenio de asociación estratégica con Food Town (Kazajistán), mediante Bimbo QSR."
+MB-053,M-BIMBO-CHINA,2006,2006,origen,El grupo opera en China desde 2006 a través de su subsidiaria Bimbo China.
+MH-VENTA-RICOLINO,M-HIST-RICOLINO,2022-11-01,1 de noviembre de 2022,venta,Vendida con el negocio de confitería Ricolino a Mondelēz International (acuerdo del 25-abr-2022; venta concluida el 1-nov-2022).
+MH-VENTA-VERO,M-HIST-VERO,2022-11-01,1 de noviembre de 2022,venta,Vendida con el negocio de confitería Ricolino a Mondelēz International (acuerdo del 25-abr-2022; venta concluida el 1-nov-2022).
+MH-VENTA-LA-CORONA,M-HIST-LA-CORONA,2022-11-01,1 de noviembre de 2022,venta,Vendida con el negocio de confitería Ricolino a Mondelēz International (acuerdo del 25-abr-2022; venta concluida el 1-nov-2022).
+MH-VENTA-CORONADO,M-HIST-CORONADO,2022-11-01,1 de noviembre de 2022,venta,Vendida con el negocio de confitería Ricolino a Mondelēz International (acuerdo del 25-abr-2022; venta concluida el 1-nov-2022).

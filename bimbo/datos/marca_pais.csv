@@ -1,0 +1,262 @@
+﻿id_marca_pais,id_marca,id_pais,archivo_logo,url_logo,texto_alternativo
+MP-MEX-01,M-BARCEL,MEX,PapasBarcel.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/PapasBarcel.png,Barcel
+MP-MEX-02,M-BIMBO,MEX,Logo-Bimbo-01.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/Logo-Bimbo-01.png,Bimbo
+MP-MEX-03,M-ARTESANO,MEX,BimboArtesano.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BimboArtesano.png,Artesano
+MP-MEX-04,M-LOGO-LOGO-DEL-HOGAR,MEX,logo-del-hogar.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-del-hogar.jpg,
+MP-MEX-05,M-EL-GLOBO,MEX,ElGlobo.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/ElGlobo.png,El Globo
+MP-MEX-06,M-LOGO-LOGO-EL-MOLINO,MEX,logo-el-molino.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-el-molino.jpg,
+MP-MEX-07,M-LOGO-LOGO-GABI,MEX,logo-gabi.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-gabi.jpg,
+MP-MEX-08,M-LARA,MEX,lara.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/lara.png,Lara
+MP-MEX-09,M-LITTLE-BITES,MEX,logo-little-bites_1.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-little-bites_1.jpg,
+MP-MEX-10,M-LOGO-LOGO-LONCHIBON,MEX,logo-lonchibon.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-lonchibon.jpg,
+MP-MEX-11,M-MARINELA,MEX,marinela.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/marinela.png,Marinela
+MP-MEX-12,M-MILPA-REAL,MEX,MilpaReal.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/MilpaReal.png,Milpa Real
+MP-MEX-13,M-OROWEAT,MEX,Oroweat.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/Oroweat.png,Oroweat
+MP-MEX-14,M-SANISSIMO,MEX,logo-sanissimo.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-sanissimo.jpg,
+MP-MEX-15,M-SARA-LEE,MEX,BC_Logo_SaraLee_FullColour%20%281%29.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BC_Logo_SaraLee_FullColour%20%281%29.png,Sara Lee
+MP-MEX-16,M-STONEMILL,MEX,logo-stonemill.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-stonemill.jpg,
+MP-MEX-17,M-SUANDY,MEX,Suandy.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/Suandy.png,Suandy
+MP-MEX-18,M-TAKIS,MEX,takis.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/takis.png,Takis
+MP-MEX-19,M-THOMAS,MEX,logo-thomas.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-thomas.jpg,
+MP-MEX-20,M-TIA-ROSA,MEX,TiaRosa.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/TiaRosa.png,Tía Rosa
+MP-MEX-21,M-WONDER,MEX,wonder.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/wonder.png,Wonder
+MP-CAN-01,M-ARTESANO,CAN,BBU_Artesano_Logo%20%281%29_0.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BBU_Artesano_Logo%20%281%29_0.png,Artesano
+MP-CAN-02,M-BON-MATIN,CAN,BonMatin.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BonMatin.png,Bon Matin
+MP-CAN-03,M-BIMBO,CAN,Logo-Bimbo-01_9.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/Logo-Bimbo-01_9.png,bimbo
+MP-CAN-04,M-DEMPSTER-S,CAN,Dempsters.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/Dempsters.png,Dempster´s
+MP-CAN-05,M-HARVEST-GOLD,CAN,HarvestGold_Logo.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/HarvestGold_Logo.png,harvest gold
+MP-CAN-06,M-HOSTESS,CAN,Hostess.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/Hostess.png,Hostess
+MP-CAN-07,M-LITTLE-BITES,CAN,logo-little-bites_0.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-little-bites_0.jpg,little bites
+MP-CAN-08,M-MARINELA,CAN,marinela_0.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/marinela_0.png,marinela
+MP-CAN-09,M-POM,CAN,pom.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/pom.png,POM
+MP-CAN-10,M-STONEMILL,CAN,Stonemill.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/Stonemill.png,Stonemill
+MP-CAN-11,M-SUN-MAID,CAN,Sunmaid.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/Sunmaid.png,Sun Maid
+MP-CAN-12,M-TENDERFLAKE,CAN,WHB_Logo_Tenderflake_FULLCOLOR.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/WHB_Logo_Tenderflake_FULLCOLOR.png,Tenderflake
+MP-CAN-13,M-TAKIS,CAN,BC_Barcel_Takis_534x669_Logo_2.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BC_Barcel_Takis_534x669_Logo_2.png,Takis
+MP-CAN-14,M-TIA-ROSA,CAN,TiaRosa_Logo_0.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/TiaRosa_Logo_0.png,tia rosa
+MP-CAN-15,M-VACHON,CAN,vachon.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/vachon.png,Vachon
+MP-CAN-16,M-VILLAGGIO,CAN,Villaggio.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/Villaggio.png,Villaggio
+MP-USA-01,M-ALFARO-S,USA,BBU_ALFAROS_Full%20Color_0.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BBU_ALFAROS_Full%20Color_0.png,Alfaro´s
+MP-USA-02,M-ANZIO-SONS,USA,BBU_Anzio%26Sons_Std%20Logo.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BBU_Anzio%26Sons_Std%20Logo.png,Anzio & Sons
+MP-USA-03,M-ARNOLD,USA,BBU_ARNOLD_Full%20Color.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BBU_ARNOLD_Full%20Color.png,Arnold
+MP-USA-04,M-ARTESANO,USA,BBU_Artesano_Logo%20%281%29.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BBU_Artesano_Logo%20%281%29.png,Artesano
+MP-USA-05,M-BALL-PARK,USA,BBU_BallPark_Art%20line.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BBU_BallPark_Art%20line.png,Ball Park
+MP-USA-06,M-BARCEL,USA,BL_LOGO_BARCEL_FULLCOLOR_2.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BL_LOGO_BARCEL_FULLCOLOR_2.png,Barcel
+MP-USA-07,M-BAYS,USA,Bays.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/Bays.png,bays
+MP-USA-08,M-BEEFSTEAK,USA,Beefsteak.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/Beefsteak.png,beefsteak
+MP-USA-09,M-BIMBO,USA,Logo-Bimbo-01_10.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/Logo-Bimbo-01_10.png,bimbo
+MP-USA-10,M-BIMBO-QSR,USA,BIMBO_QSR_4_2.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BIMBO_QSR_4_2.png,Bimbo QSR
+MP-USA-11,M-BOBOLI,USA,BBU_Boboli_logo.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BBU_Boboli_logo.png,Boboli
+MP-USA-12,M-BROWNBERRY,USA,BBU_BROWNBERRY_Full%20Color.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BBU_BROWNBERRY_Full%20Color.png,Brownberry
+MP-USA-13,M-COLONIAL,USA,BBU_COLONIAL_Art%20line.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BBU_COLONIAL_Art%20line.png,Colonial
+MP-USA-14,M-D-ITALIANO,USA,BBU_DItaliano_Logo.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BBU_DItaliano_Logo.png,D´Italiano
+MP-USA-15,M-EMMYS,USA,emmys%20logo.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/emmys%20logo.png,emmys
+MP-USA-16,M-ENTENMANN-S,USA,BBU_ENTENMANNS_Art%20line_0.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BBU_ENTENMANNS_Art%20line_0.png,Entenmann´s
+MP-USA-17,M-FRANCISCO,USA,BBU_FRANCISCO_Full%20Color.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BBU_FRANCISCO_Full%20Color.png,Francisco
+MP-USA-18,M-FREIHOFER-S,USA,BBU_Freihofer_Logo.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BBU_Freihofer_Logo.png,Freihofer´s
+MP-USA-19,M-GOLDMINER,USA,WHB_Logo_CaliforniaGoldminer_BW.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/WHB_Logo_CaliforniaGoldminer_BW.png,Goldminer
+MP-USA-20,M-GRACE-BAKING,USA,BBU_Grace%20Baking_Art%20line.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BBU_Grace%20Baking_Art%20line.png,Grace Baking
+MP-USA-21,M-HEINERS,USA,Heiners.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/Heiners.png,heiners
+MP-USA-22,M-J-J-NISSEN,USA,BBU_JJ%20Nissen%20Logo.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BBU_JJ%20Nissen%20Logo.png,J.J. Nissen
+MP-USA-23,M-LENDERS,USA,lenders-2021-logo.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/lenders-2021-logo.png,lenders
+MP-USA-24,M-LITTLE-BITES,USA,logo-little-bites_2.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-little-bites_2.jpg,Little bites
+MP-USA-25,M-MAIERS,USA,BBU_MAIERS_Full%20Color.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BBU_MAIERS_Full%20Color.png,Maiers
+MP-USA-26,M-MARINELA,USA,Marinela.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/Marinela.png,marinela
+MP-USA-27,M-MOTHER-S,USA,BBU_Mothers_Logo.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BBU_Mothers_Logo.png,Mother´s
+MP-USA-28,M-MRS-BAIRD-S,USA,BBU_MrsBairds_Art%20line_0.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BBU_MrsBairds_Art%20line_0.png,Mrs Baird´s
+MP-USA-29,M-NATURE-S-HARVEST,USA,BBU_NHV%20Logo%20sunburst.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BBU_NHV%20Logo%20sunburst.png,Nature´s Harvest
+MP-USA-30,M-OROWEAT,USA,BM_LOGO_OROWEAT_FULLCOLOR_1.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BM_LOGO_OROWEAT_FULLCOLOR_1.png,Oroweat
+MP-USA-31,M-SAN-LUIS-SOURDOUGH,USA,BBU_San%20Luis_Artline.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BBU_San%20Luis_Artline.png,San Luis Sourdough
+MP-USA-32,M-SANISSIMO,USA,logo-sanissimo_0.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-sanissimo_0.jpg,sanissimo
+MP-USA-33,M-SARA-LEE,USA,BC_Logo_SaraLee_FullColour_0.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BC_Logo_SaraLee_FullColour_0.png,Sara Lee
+MP-USA-34,M-STROEHMANN,USA,BBU_STROEHMANN_Art%20line.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BBU_STROEHMANN_Art%20line.png,Stroehmann
+MP-USA-35,M-BIMBO,USA,Bimbo.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/Bimbo.png,bimbo
+MP-USA-36,M-TAKIS,USA,BC_Barcel_Takis_534x669_Logo_1.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BC_Barcel_Takis_534x669_Logo_1.png,Takis
+MP-USA-37,M-TENDERFLAKE,USA,Tenderflake%20Logo_png.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/Tenderflake%20Logo_png.png,tenderflake
+MP-USA-38,M-RUSTIK,USA,RUSTIK_logo_BLACK.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/RUSTIK_logo_BLACK.png,rustik
+MP-USA-39,M-CHEESECAKE,USA,CheesecakeFactoryAtHome_Registered_brown.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/CheesecakeFactoryAtHome_Registered_brown.png,cheesecake
+MP-USA-40,M-THOMAS,USA,thomaslogoupdate.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/thomaslogoupdate.png,thomas
+MP-USA-41,M-TIA-ROSA,USA,TiaRosa_Logo.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/TiaRosa_Logo.png,tia rosa
+MP-USA-42,M-RAINBO,USA,BBU_RAINBO_Full%20Color.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BBU_RAINBO_Full%20Color.png,Rainbo
+MP-USA-43,M-WH,USA,WH%20brandmark%20w%20register%20%28002%29.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/WH%20brandmark%20w%20register%20%28002%29.png,WH
+MP-COL-01,M-ARTESANO,COL,logo-artesano-masa-madre_3.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-artesano-masa-madre_3.jpg,Artesano
+MP-COL-02,M-BIMBO,COL,Logo-Bimbo-01_0.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/Logo-Bimbo-01_0.png,Bimbo
+MP-COL-03,M-FIT,COL,BCO_FIT_Art%20line.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BCO_FIT_Art%20line.png,Fit
+MP-COL-04,M-VITAL,COL,BP_BIMBO_PANVITAL_17X13_LOGO_1.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BP_BIMBO_PANVITAL_17X13_LOGO_1.png,Vital
+MP-COL-05,M-GUADALUPE,COL,BCO_GUADALUPE_Art%20line.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BCO_GUADALUPE_Art%20line.png,Guadalupe
+MP-COL-06,M-LALO,COL,BCO_LALO_Art%20line.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BCO_LALO_Art%20line.png,Lalo
+MP-COL-07,M-MAMA-INES,COL,BCO_MAM%C3%81%20INES_Art%20line.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BCO_MAM%C3%81%20INES_Art%20line.png,Mamá Inés
+MP-COL-08,M-MARINELA,COL,logo-marinela.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-marinela.png,Marinela
+MP-COL-09,M-MR-BROWN,COL,BCO_Mr%20Brown_Full%20Color.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BCO_Mr%20Brown_Full%20Color.png,Mr. Brown
+MP-COL-10,M-SANISSIMO,COL,logo-sanissimo_1.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-sanissimo_1.jpg,Sanissimo
+MP-COL-11,M-TIA-ROSA,COL,BM_LOGO_TIAROSA_FULLCOLOR_PERSONAJE%20%281%29.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BM_LOGO_TIAROSA_FULLCOLOR_PERSONAJE%20%281%29.png,Tía Rosa
+MP-CRI-01,M-ARTESANO,CRI,logo-artesano-masa-madre_1.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-artesano-masa-madre_1.jpg,Artesano
+MP-CRI-02,M-BIMBO,CRI,Logo-Bimbo-01_1.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/Logo-Bimbo-01_1.png,bimbo
+MP-CRI-03,M-VITAL,CRI,BP_BIMBO_PANVITAL_17X13_LOGO.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BP_BIMBO_PANVITAL_17X13_LOGO.png,Vital
+MP-CRI-04,M-MARINELA,CRI,logo-marinela_0.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-marinela_0.jpg,Marinela
+MP-CRI-05,M-MILPA-REAL,CRI,logo-milpa-real_0.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-milpa-real_0.jpg,Milpa Real
+MP-CRI-06,M-SANISSIMO,CRI,logo-sanissimo_3.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-sanissimo_3.jpg,Sanissimo
+MP-CRI-07,M-SARA-LEE,CRI,logo-sara-lee.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-sara-lee.jpg,Sara Lee
+MP-CRI-08,M-TULIPAN,CRI,logo-tulipan.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-tulipan.jpg,Tulipán
+MP-ECU-01,M-ARTESANO,ECU,logo-artesano-masa-madre_0.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-artesano-masa-madre_0.jpg,Artesano
+MP-ECU-02,M-BIMBO,ECU,Logo-Bimbo-01_2.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/Logo-Bimbo-01_2.png,bimbo
+MP-ECU-03,M-BRAUN,ECU,BEC_BRAUN_Art%20line.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BEC_BRAUN_Art%20line.png,Braun
+MP-ECU-04,M-MARINELA,ECU,logo-marinela_2.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-marinela_2.png,Marinela
+MP-ECU-05,M-SANISSIMO,ECU,logo-sanissimo_4.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-sanissimo_4.jpg,Sanissimo
+MP-ECU-06,M-SUPAN,ECU,BEC_LOGO_SUPAN_FULLCOLOR.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BEC_LOGO_SUPAN_FULLCOLOR.png,Supan
+MP-SLV-01,M-ARTESANO,SLV,logo-artesano-masa-madre.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-artesano-masa-madre.jpg,Artesano
+MP-SLV-02,M-BARCEL,SLV,BL_LOGO_BARCEL_FULLCOLOR_0.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BL_LOGO_BARCEL_FULLCOLOR_0.png,Barcel
+MP-SLV-03,M-BIMBO,SLV,Logo-Bimbo-01_3.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/Logo-Bimbo-01_3.png,bimbo
+MP-SLV-04,M-EUROPA,SLV,BGU_LOGO_EUROPA_FULLCOLOR_0.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BGU_LOGO_EUROPA_FULLCOLOR_0.png,Europa
+MP-SLV-05,M-MARINELA,SLV,logo-marinela.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-marinela.jpg,Marinela
+MP-SLV-06,M-MILPA-REAL,SLV,logo-milpa-real.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-milpa-real.jpg,Milpa Real
+MP-SLV-07,M-MONARCA,SLV,RAC_MONARCA_LOGO.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/RAC_MONARCA_LOGO.png,Monarca
+MP-SLV-08,M-SANISSIMO,SLV,logo-sanissimo_5.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-sanissimo_5.jpg,Sanissimo
+MP-GTM-01,M-ARTESANO,GTM,logo-artesano-masa-madre_4.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-artesano-masa-madre_4.jpg,Artesano
+MP-GTM-02,M-BIMBO,GTM,Logo-Bimbo-01_4.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/Logo-Bimbo-01_4.png,bimbo
+MP-GTM-03,M-MARINELA,GTM,logo-marinela_1.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-marinela_1.jpg,Marinela
+MP-GTM-04,M-EUROPA,GTM,BGU_LOGO_EUROPA_FULLCOLOR.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BGU_LOGO_EUROPA_FULLCOLOR.png,Europa
+MP-GTM-05,M-LA-MEJOR,GTM,logo-la-mejor.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-la-mejor.jpg,La Mejor
+MP-GTM-06,M-MILPA-REAL,GTM,logo-milpa-real_1.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-milpa-real_1.jpg,Milpa Real
+MP-GTM-07,M-SANISSIMO,GTM,logo-sanissimo_6.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-sanissimo_6.jpg,Sanissimo
+MP-HND-01,M-BIMBO,HND,Logo-Bimbo-01_5.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/Logo-Bimbo-01_5.png,bimbo
+MP-HND-02,M-MARINELA,HND,logo-marinela_2.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-marinela_2.jpg,Marinela
+MP-HND-03,M-SANISSIMO,HND,logo-sanissimo_7.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-sanissimo_7.jpg,Sanissimo
+MP-HND-04,M-ARTESANO,HND,logo-artesano-masa-madre_5.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-artesano-masa-madre_5.jpg,Artesano
+MP-HND-05,M-MILPA-REAL,HND,logo-milpa-real_2.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-milpa-real_2.jpg,Milpa Real
+MP-HND-06,M-LA-MEJOR,HND,logo-la-mejor_0.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-la-mejor_0.jpg,La Mejor
+MP-HND-07,M-MONARCA,HND,RAC_MONARCA_LOGO_0.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/RAC_MONARCA_LOGO_0.png,Monarca
+MP-NIC-01,M-BIMBO,NIC,Logo-Bimbo-01_6.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/Logo-Bimbo-01_6.png,bimbo
+MP-NIC-02,M-MARINELA,NIC,logo-marinela_3.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-marinela_3.jpg,Marinela
+MP-NIC-03,M-MONARCA,NIC,RAC_MONARCA_LOGO_1.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/RAC_MONARCA_LOGO_1.png,Monarca
+MP-NIC-04,M-SANISSIMO,NIC,logo-sanissimo_8.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-sanissimo_8.jpg,Sanissimo
+MP-NIC-05,M-ARTESANO,NIC,logo-artesano-masa-madre_6.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-artesano-masa-madre_6.jpg,Artesano
+MP-NIC-06,M-MILPA-REAL,NIC,logo-milpa-real_3.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-milpa-real_3.jpg,Milpa Real
+MP-PAN-01,M-BIMBO,PAN,Logo-Bimbo-01_7.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/Logo-Bimbo-01_7.png,bimbo
+MP-PAN-02,M-MARINELA,PAN,logo-marinela_4.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-marinela_4.jpg,Marinela
+MP-PAN-03,M-SANISSIMO,PAN,logo-sanissimo_9.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-sanissimo_9.jpg,Sanissimo
+MP-PAN-04,M-PIX,PAN,RAC_PIX_LOGO.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/RAC_PIX_LOGO.png,Pix
+MP-PAN-05,M-VITAL,PAN,BP_BIMBO_PANVITAL_17X13_LOGO_0.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BP_BIMBO_PANVITAL_17X13_LOGO_0.png,Vital
+MP-PAN-06,M-ARTESANO,PAN,logo-artesano-masa-madre_7.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-artesano-masa-madre_7.jpg,Artesano
+MP-VEN-01,M-BIMBO,VEN,Logo-Bimbo-01_8.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/Logo-Bimbo-01_8.png,bimbo
+MP-VEN-02,M-MARINELA,VEN,logo-marinela_0.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-marinela_0.png,Marinela
+MP-VEN-03,M-HOLSUM,VEN,BVE_Logo%20Holsum_Art%20line_Full%20Color.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BVE_Logo%20Holsum_Art%20line_Full%20Color.png,Holsum
+MP-VEN-04,M-ARTESANO,VEN,logo-artesano-masa-madre_2.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-artesano-masa-madre_2.jpg,Artesano
+MP-VEN-05,M-SANISSIMO,VEN,logo-sanissimo_2.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-sanissimo_2.jpg,Sanissimo
+MP-VEN-06,M-OROWEAT,VEN,logo-oroweat.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-oroweat.jpg,Oroweat
+MP-ARG-01,M-BIMBO,ARG,logo-cintillo-bimbo.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-cintillo-bimbo.jpg,bimbo
+MP-ARG-02,M-LACTAL,ARG,BA_LACTAL_Art%20line_0.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BA_LACTAL_Art%20line_0.png,lactal
+MP-ARG-03,M-ARTESANO,ARG,logo-artesano-masa-madre_8.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-artesano-masa-madre_8.jpg,artesano
+MP-ARG-04,M-FARGO,ARG,FARGO.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/FARGO.png,fargo
+MP-ARG-05,M-OROWEAT,ARG,OROWEAT_0.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/OROWEAT_0.png,orowet
+MP-ARG-06,M-TIA-ROSA,ARG,Nuevo%20logo%20Tia%20Rosa%202022.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/Nuevo%20logo%20Tia%20Rosa%202022.png,tia rosa
+MP-ARG-07,M-RAPIDITAS,ARG,bimbo-RAPIDITAS_1.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/bimbo-RAPIDITAS_1.png,rapiditas
+MP-BRA-01,M-BIMBO,BRA,logo-bimbo.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-bimbo.jpg,Bimbo
+MP-BRA-02,M-PULLMAN,BRA,logo-pullman-osito.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-pullman-osito.jpg,Pullman
+MP-BRA-03,M-PLUSVITA,BRA,logo-plusvita-osito.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-plusvita-osito.jpg,Plusvita
+MP-BRA-04,M-NUTRELLA,BRA,Nutrella.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/Nutrella.png,Nutrella
+MP-BRA-05,M-ANA-MARIA,BRA,NOVO_LOGO.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/NOVO_LOGO.png,Ana Maria
+MP-BRA-06,M-RAP-10,BRA,logo-rap10.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-rap10.jpg,Rap 10
+MP-BRA-07,M-CROCCANTISSIMO,BRA,logo-bimbo-principal.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-bimbo-principal.jpg,Croccantissimo
+MP-BRA-08,M-PINGUINOS,BRA,logo-pinguinos.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-pinguinos.jpg,Pingüinos
+MP-BRA-09,M-TAKIS,BRA,LOGO_TAKIS.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/LOGO_TAKIS.png,takis
+MP-BRA-10,M-WICKBOLD,BRA,logo-wick.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-wick.jpg,Wickbold
+MP-BRA-11,M-SEVEN-BOYS,BRA,logo-seven.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-seven.jpg,Seven Boys
+MP-CHL-01,M-RAPIDITAS,CHL,BPR_BIMBO%20RAPIDITAS_Full%20Color_0.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BPR_BIMBO%20RAPIDITAS_Full%20Color_0.png,Rapiditas
+MP-CHL-02,M-MARINELA,CHL,logo-marinela_5.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-marinela_5.jpg,Marinela
+MP-CHL-03,M-TIA-ROSA,CHL,BM_LOGO_TIAROSA_FULLCOLOR_PERSONAJE_1.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BM_LOGO_TIAROSA_FULLCOLOR_PERSONAJE_1.png,Tía Rosa
+MP-CHL-04,M-SANISSIMO,CHL,logo-sanissimo_10.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-sanissimo_10.jpg,Sanissimo
+MP-CHL-05,M-CENA,CHL,IDEAL_CENA_Art%20line.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/IDEAL_CENA_Art%20line.png,Cena
+MP-CHL-06,M-LAGOS-DEL-SUR,CHL,IDEAL_LAGOS%20DEL%20SUR_Art%20line_0.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/IDEAL_LAGOS%20DEL%20SUR_Art%20line_0.png,Lagos del Sur
+MP-CHL-07,M-FUCHIS,CHL,IDEAL_FUCHS_Art%20line.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/IDEAL_FUCHS_Art%20line.png,Fuchis
+MP-CHL-08,M-AGUA-DE-PIEDRA,CHL,IDEAL_AGUA%20DE%20PIEDRA_Art%20line.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/IDEAL_AGUA%20DE%20PIEDRA_Art%20line.png,Agua de Piedra
+MP-PRY-01,M-BIMBO,PRY,logo-bimbo_0.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-bimbo_0.jpg,bimbo
+MP-PRY-02,M-PANTODOS,PRY,pantodos.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/pantodos.png,pantodos
+MP-PRY-03,M-ARTESANO,PRY,logo-artesano-masa-madre_9.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-artesano-masa-madre_9.jpg,Artesano
+MP-PRY-04,M-OROWEAT,PRY,OROWEAT_1.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/OROWEAT_1.png,oroweat
+MP-PRY-05,M-TIA-ROSA,PRY,Nuevo%20logo%20Tia%20Rosa%202022_1.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/Nuevo%20logo%20Tia%20Rosa%202022_1.png,tia rosa
+MP-PRY-06,M-SANISSIMO,PRY,Logo_Sanissimo_2021%20%28alta%29_0.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/Logo_Sanissimo_2021%20%28alta%29_0.png,sanissimo
+MP-PER-01,M-BIMBO,PER,logo-bimbo_1.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-bimbo_1.jpg,bimbo
+MP-PER-02,M-PYC,PER,LOGOTIPO%20PYC%202024.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/LOGOTIPO%20PYC%202024.png,PyC
+MP-PER-03,M-MARINELA,PER,Logo_Marinela_Alta.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/Logo_Marinela_Alta.png,marinela
+MP-PER-04,M-ROLLY-S,PER,BP_ROLLYS_ARTLINES.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BP_ROLLYS_ARTLINES.png,Rolly´s
+MP-PER-05,M-VITAL,PER,BP_BIMBO_PANVITAL_17X13_LOGO_3_0.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BP_BIMBO_PANVITAL_17X13_LOGO_3_0.png,vital
+MP-PER-06,M-SANISSIMO,PER,Logo_Sanissimo_2021%20%28alta%29.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/Logo_Sanissimo_2021%20%28alta%29.png,sanissimo
+MP-PER-07,M-ARTESANO,PER,logo-artesano-masa-madre_10.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-artesano-masa-madre_10.jpg,Artesano
+MP-PER-08,M-TIA-ROSA,PER,Nuevo%20logo%20Tia%20Rosa%202022_0.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/Nuevo%20logo%20Tia%20Rosa%202022_0.png,tia rosa
+MP-PER-09,M-NUTRA-BIEN,PER,LogoNutraBienAlta.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/LogoNutraBienAlta.png,nutra bien
+MP-PER-10,M-RAPIDITAS,PER,bimbo-RAPIDITAS_2.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/bimbo-RAPIDITAS_2.png,rapiditas
+MP-URY-01,M-SORCHANTES,URY,LOS%20SORCHANTES.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/LOS%20SORCHANTES.png,sorchantes
+MP-URY-02,M-BIMBO,URY,logo-bimbo_2.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-bimbo_2.jpg,Bimbo
+MP-URY-03,M-VITAL,URY,BP_BIMBO_PANVITAL_17X13_LOGO_3.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BP_BIMBO_PANVITAL_17X13_LOGO_3.png,Vital
+MP-URY-04,M-ARTESANO,URY,logo-artesano-masa-madre_11.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-artesano-masa-madre_11.jpg,Artesano
+MP-URY-05,M-MAESTRO-CUBANO,URY,LogoMaestroCubanoAlta.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/LogoMaestroCubanoAlta.png,maestro cubano
+MP-URY-06,M-SANISSIMO,URY,Logo_Sanissimo_2021%20%28alta%29_1.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/Logo_Sanissimo_2021%20%28alta%29_1.png,sanissimo
+MP-URY-07,M-PANCATALAN,URY,BU_Logo%20Pancatalan_Art%20line.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BU_Logo%20Pancatalan_Art%20line.png,Pancatalán
+MP-URY-08,M-NUTRA-BIEN,URY,LogoNutraBienAlta_0.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/LogoNutraBienAlta_0.png,Nutra bien
+MP-URY-09,M-TIA-ROSA,URY,Nuevo%20logo%20Tia%20Rosa%202022_2.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/Nuevo%20logo%20Tia%20Rosa%202022_2.png,tia rosa
+MP-URY-10,M-RAPIDITAS,URY,bimbo-RAPIDITAS_3.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/bimbo-RAPIDITAS_3.png,rapiditas
+MP-HRV-01,M-YOUR-5-MINUTES,HRV,y5m_logo_1.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/y5m_logo_1.png,Your 5 Minutes
+MP-HRV-02,M-DON-DON,HRV,don_don_logo.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/don_don_logo.jpg,Don Don
+MP-SVN-01,M-YOUR-5-MINUTES,SVN,y5m_logo_2.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/y5m_logo_2.png,Your 5 Minutes
+MP-SVN-02,M-LOGO-PEKARNA-GROSUPLJE-LOGO,SVN,pekarna_grosuplje_logo.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/pekarna_grosuplje_logo.jpg,
+MP-SVN-03,M-DON-DON,SVN,don_don_logo_0.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/don_don_logo_0.jpg,Don Don
+MP-ESP-01,M-OROWEAT,ESP,Oroweat_0.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/Oroweat_0.png,Oroweat
+MP-ESP-02,M-ORTIZ,ESP,Ortiz.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/Ortiz.png,Ortiz
+MP-ESP-03,M-SILUETA,ESP,Silueta.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/Silueta.png,Silueta
+MP-ESP-04,M-THE-RUSTIK-BAKERY,ESP,RustikBakery.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/RustikBakery.png,The Rustik Bakery
+MP-ESP-05,M-MARTINEZ,ESP,BI_LOGO_MARTINEZ_FULLCOLOR.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BI_LOGO_MARTINEZ_FULLCOLOR.png,Martínez
+MP-ESP-06,M-BOLLYCAO,ESP,BollyCao.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BollyCao.png,Bollycao
+MP-ESP-07,M-PANTERA-ROSA,ESP,BI_LOGO_PANTERAROSA_FULLCOLOR.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BI_LOGO_PANTERAROSA_FULLCOLOR.png,Pantera Rosa
+MP-ESP-08,M-ARTESANO,ESP,logo-artesano-masa-madre_12.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-artesano-masa-madre_12.jpg,Artesano
+MP-ESP-09,M-LITTLE-BITES,ESP,logo-little-bites_3.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-little-bites_3.jpg,Little Bites
+MP-ESP-10,M-LA-BELLA-EASO,ESP,BellaEaso.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BellaEaso.png,La Bella Easo
+MP-ESP-11,M-POP-UP,ESP,BE_POPUP_LOGO_FULLCOLOR_V02_A16.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BE_POPUP_LOGO_FULLCOLOR_V02_A16.png,Pop Up
+MP-ESP-12,M-TAKIS,ESP,takis_0.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/takis_0.png,Takis
+MP-ESP-13,M-TIGRETON,ESP,BI_LOGO_TIGRETON_FULLCOLOR.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BI_LOGO_TIGRETON_FULLCOLOR.png,Tigretón
+MP-ESP-14,M-DONETTES,ESP,Donettes.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/Donettes.png,Donettes
+MP-ESP-15,M-DONUTS,ESP,Donuts.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/Donuts.png,Donuts
+MP-ESP-16,M-WEIKIS,ESP,Weikis.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/Weikis.png,Weikis
+MP-ESP-17,M-QE,ESP,Qe.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/Qe.png,Qé
+MP-FRA-01,M-BIMBO-QSR,FRA,BIMBO_QSR_0.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BIMBO_QSR_0.png,Bimbo QSR
+MP-ITA-01,M-BIMBO-QSR,ITA,BIMBO_QSR_3.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BIMBO_QSR_3.png,Bimbo QSR
+MP-MAR-01,M-BELLE,MAR,BMA_Belle_Logo_V01_A18.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BMA_Belle_Logo_V01_A18.png,Belle
+MP-MAR-02,M-BIMBO,MAR,logo-cintillo-bimbo_1.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-cintillo-bimbo_1.jpg,Bimbo
+MP-MAR-03,M-LOGO-LOGO-CHEF-DU-PAIN,MAR,logo-chef-du-pain.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-chef-du-pain.jpg,
+MP-MNE-01,M-YOUR-5-MINUTES,MNE,y5m_logo_0.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/y5m_logo_0.png,
+MP-PRT-01,M-BIMBO,PRT,logo-cintillo-bimbo_0.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-cintillo-bimbo_0.jpg,Bimbo
+MP-PRT-02,M-OROWEAT,PRT,Oroweat_1.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/Oroweat_1.png,Oroweat
+MP-PRT-03,M-SILUETA,PRT,BI_LOGO_SILUETA_FULLCOLOR_0.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BI_LOGO_SILUETA_FULLCOLOR_0.png,Silueta
+MP-PRT-04,M-THINS,PRT,BE_LOGO_THINS_V02_C01_COLOR_0.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BE_LOGO_THINS_V02_C01_COLOR_0.png,Thins
+MP-PRT-05,M-ORTIZ,PRT,BE_LOGO_ORTIZ_V05_COLOR-01_0.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BE_LOGO_ORTIZ_V05_COLOR-01_0.png,Ortiz
+MP-PRT-06,M-ARTESANO,PRT,logo-artesano-masa-madre_13.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-artesano-masa-madre_13.jpg,Artesano
+MP-PRT-07,M-DONUTS,PRT,Donuts_0.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/Donuts_0.png,Donuts
+MP-PRT-08,M-BOLLYCAO,PRT,Bollycao.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/Bollycao.png,Bollycao
+MP-PRT-09,M-DONETTES,PRT,BE_DONETTES_LOGO_V01_A19_0.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BE_DONETTES_LOGO_V01_A19_0.png,Donettes
+MP-PRT-10,M-THE-RUSTIK-BAKERY,PRT,BI_LOGO_RUSTIKBAKERY_BLACK_0.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BI_LOGO_RUSTIKBAKERY_BLACK_0.png,The Rustik Bakery
+MP-PRT-11,M-MANHAZITOS,PRT,Manhazitos.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/Manhazitos.png,Manhazitos
+MP-GBR-01,M-NEWYORKBAKERY,GBR,NewYorkBakery.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/NewYorkBakery.png,NewYorkBakery
+MP-GBR-02,M-TAKIS,GBR,takis_1.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/takis_1.png,Takis
+MP-ROU-01,M-VEL-PITAR,ROU,Sigla%20Finala%20fara%20spate.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/Sigla%20Finala%20fara%20spate.jpg,Vel Pitar
+MP-RUS-01,M-BIMBO-QSR,RUS,BIMBO_QSR_6.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BIMBO_QSR_6.png,Bimbo QSR
+MP-SRB-01,M-LOGO-ZITOPEK-LOGO,SRB,zitopek_logo.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/zitopek_logo.jpg,
+MP-SRB-02,M-YOUR-5-MINUTES,SRB,y5m_logo.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/y5m_logo.png,
+MP-SRB-03,M-LULU,SRB,lulu_logo.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/lulu_logo.jpg,lulu
+MP-ZAF-01,M-BIMBO-QSR,ZAF,BIMBO_QSR_7.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BIMBO_QSR_7.png,Bimbo QSR
+MP-CHE-01,M-BIMBO-QSR,CHE,BIMBO_QSR_9.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BIMBO_QSR_9.png,Bimbo QSR
+MP-CHE-02,M-FORTISA,CHE,LOGO_Fortisa.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/LOGO_Fortisa.png,Fortisa
+MP-TUN-01,M-MOURIN,TUN,logo%20MOD%20fond%20transparent%20.jpeg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo%20MOD%20fond%20transparent%20.jpeg,mourin
+MP-TUN-02,M-SNAPY,TUN,logo-snapy-2.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-snapy-2.jpg,Snapy
+MP-UKR-01,M-BIMBO-QSR,UKR,BIMBO_QSR_11.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BIMBO_QSR_11.png,Bimbo QSR
+MP-CHN-01,M-BIMBO-CHINA,CHN,OsitoBimbo.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/OsitoBimbo.jpg,Bimbo China
+MP-CHN-02,M-MANKATTAN,CHN,mankattan.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/mankattan.png,Mankattan
+MP-CHN-03,M-MILLIONHOUSE,CHN,MillionHouse.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/MillionHouse.png,MillionHouse
+MP-CHN-04,M-BIMBO-QSR,CHN,BIMBO_QSR_4_0.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BIMBO_QSR_4_0.png,Bimbo QSR
+MP-CHN-05,M-LOGO-LOGO-ARTESANO-MASA-MADRE-14,CHN,logo-artesano-masa-madre_14.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-artesano-masa-madre_14.jpg,
+MP-CHN-06,M-THOMAS,CHN,logo-thomas_0.jpg,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/logo-thomas_0.jpg,
+MP-KOR-01,M-BIMBO-QSR,KOR,BIMBO_QSR_13.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BIMBO_QSR_13.png,Bimbo QSR
+MP-IND-01,M-HARVEST-GOLD,IND,HarvestGold.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/HarvestGold.png,Harvest Gold
+MP-IND-02,M-KITTY,IND,kitty.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/kitty.png,kitty
+MP-IND-03,M-MODERN,IND,modern.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/modern.png,modern
+MP-KAZ-01,M-BIMBO-QSR,KAZ,BIMBO_QSR_16.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BIMBO_QSR_16.png,Bimbo QSR
+MP-TUR-01,M-BIMBO-QSR,TUR,BIMBO_QSR_18.png,https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/styles/medium/public/marcas/BIMBO_QSR_18.png,Bimbo QSR

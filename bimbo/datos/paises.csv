@@ -1,0 +1,55 @@
+﻿id_pais,nombre,continente,region_bimbo,slug_web,operacion_directa_web_2026,nota
+MEX,México,América del Norte,México,mexico/mexico,sí,
+CAN,Canadá,América del Norte,Norteamérica,norteamerica/canada,sí,
+USA,Estados Unidos,América del Norte,Norteamérica,norteamerica/estados-unidos,sí,
+COL,Colombia,América del Sur,Centroamérica,centroamerica/colombia,sí,
+CRI,Costa Rica,América Central,Centroamérica,centroamerica/costa-rica,sí,
+ECU,Ecuador,América del Sur,Centroamérica,centroamerica/ecuador,sí,
+SLV,El Salvador,América Central,Centroamérica,centroamerica/el-salvador,sí,
+GTM,Guatemala,América Central,Centroamérica,centroamerica/guatemala,sí,
+HND,Honduras,América Central,Centroamérica,centroamerica/honduras,sí,
+NIC,Nicaragua,América Central,Centroamérica,centroamerica/nicaragua,sí,
+PAN,Panamá,América Central,Centroamérica,centroamerica/panama,sí,
+VEN,Venezuela,América del Sur,Centroamérica,centroamerica/venezuela,sí,
+ARG,Argentina,América del Sur,Sudamérica,sudamerica/argentina,sí,
+BRA,Brasil,América del Sur,Sudamérica,sudamerica/brasil,sí,
+CHL,Chile,América del Sur,Sudamérica,sudamerica/chile,sí,
+PRY,Paraguay,América del Sur,Sudamérica,sudamerica/paraguay,sí,
+PER,Perú,América del Sur,Sudamérica,sudamerica/peru,sí,
+URY,Uruguay,América del Sur,Sudamérica,sudamerica/uruguay,sí,
+HRV,Croacia,Europa,Europa y África,europa-y-africa/croacia,sí,
+SVN,Eslovenia,Europa,Europa y África,europa-y-africa/eslovenia,sí,
+ESP,España,Europa,Europa y África,europa-y-africa/espana,sí,
+FRA,Francia,Europa,Europa y África,europa-y-africa/francia,sí,
+ITA,Italia,Europa,Europa y África,europa-y-africa/italia,sí,
+MAR,Marruecos,África,Europa y África,europa-y-africa/marruecos,sí,
+MNE,Montenegro,Europa,Europa y África,europa-y-africa/montenegro,sí,
+PRT,Portugal,Europa,Europa y África,europa-y-africa/portugal,sí,
+GBR,Reino Unido,Europa,Europa y África,europa-y-africa/reino-unido,sí,
+ROU,Rumania,Europa,Europa y África,europa-y-africa/rumania,sí,
+RUS,Rusia,Europa y Asia,Europa y África,europa-y-africa/rusia,sí,
+SRB,Serbia,Europa,Europa y África,europa-y-africa/serbia,sí,
+ZAF,Sudáfrica,África,Europa y África,europa-y-africa/sudafrica,sí,
+CHE,Suiza,Europa,Europa y África,europa-y-africa/suiza,sí,
+TUN,Túnez,África,Europa y África,europa-y-africa/tunez,sí,
+UKR,Ucrania,Europa,Europa y África,europa-y-africa/ucrania,sí,
+CHN,China,Asia,Asia,asia/china,sí,
+KOR,Corea del Sur,Asia,Asia,asia/corea-del-sur,sí,
+IND,India,Asia,Asia,asia/india,sí,
+KAZ,Kazajistán,Asia,Asia,asia/kazajistan,sí,
+TUR,Turquía,Europa y Asia,Asia,asia/turquia,sí,
+FIN,Finlandia,Europa,,,no,País donde el grupo registra sociedades (estructura societaria 2T26 o 3T26) o mencionado en una operación; no figura entre los 39 países de «Nuestras marcas».
+ISR,Israel,Asia,,,no,País donde el grupo registra sociedades (estructura societaria 2T26 o 3T26) o mencionado en una operación; no figura entre los 39 países de «Nuestras marcas».
+AND,Andorra,Europa,,,no,País donde el grupo registra sociedades (estructura societaria 2T26 o 3T26) o mencionado en una operación; no figura entre los 39 países de «Nuestras marcas».
+MYS,Malasia,Asia,,,no,País donde el grupo registra sociedades (estructura societaria 2T26 o 3T26) o mencionado en una operación; no figura entre los 39 países de «Nuestras marcas».
+DOM,República Dominicana,América Central y el Caribe,,,no,País donde el grupo registra sociedades (estructura societaria 2T26 o 3T26) o mencionado en una operación; no figura entre los 39 países de «Nuestras marcas».
+BGR,Bulgaria,Europa,,,no,País donde el grupo registra sociedades (estructura societaria 2T26 o 3T26) o mencionado en una operación; no figura entre los 39 países de «Nuestras marcas».
+MKD,República de Macedonia del Norte,Europa,,,no,País donde el grupo registra sociedades (estructura societaria 2T26 o 3T26) o mencionado en una operación; no figura entre los 39 países de «Nuestras marcas».
+HUN,Hungría,Europa,,,no,País donde el grupo registra sociedades (estructura societaria 2T26 o 3T26) o mencionado en una operación; no figura entre los 39 países de «Nuestras marcas».
+GRC,Grecia,Europa,,,no,País donde el grupo registra sociedades (estructura societaria 2T26 o 3T26) o mencionado en una operación; no figura entre los 39 países de «Nuestras marcas».
+POL,Polonia,Europa,,,no,País donde el grupo registra sociedades (estructura societaria 2T26 o 3T26) o mencionado en una operación; no figura entre los 39 países de «Nuestras marcas».
+CZE,República Checa,Europa,,,no,País donde el grupo registra sociedades (estructura societaria 2T26 o 3T26) o mencionado en una operación; no figura entre los 39 países de «Nuestras marcas».
+BIH,Bosnia,Europa,,,no,País donde el grupo registra sociedades (estructura societaria 2T26 o 3T26) o mencionado en una operación; no figura entre los 39 países de «Nuestras marcas».
+NLD,Países Bajos,Europa,,,no,País donde el grupo registra sociedades (estructura societaria 2T26 o 3T26) o mencionado en una operación; no figura entre los 39 países de «Nuestras marcas».
+DEU,Alemania,Europa,,,no,País donde el grupo registra sociedades (estructura societaria 2T26 o 3T26) o mencionado en una operación; no figura entre los 39 países de «Nuestras marcas».
+AZE,República de Azerbaiyán,Asia,,,no,País donde el grupo registra sociedades (estructura societaria 2T26 o 3T26) o mencionado en una operación; no figura entre los 39 países de «Nuestras marcas».
